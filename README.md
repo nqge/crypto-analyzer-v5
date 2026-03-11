@@ -54,7 +54,33 @@ crypto-analyzer-v5/
 cd crypto-analyzer-v5
 npm install
 ```
+ 🚀 使用步骤
 
+  1. 安装依赖
+
+  cd D:\AI\crypto-analyzer-v5
+  npm install
+
+  2. 启动日志服务器
+
+  node server/log_server.js
+
+  3. 启动代理服务器（新开一个终端）
+
+  node proxy.js
+
+  4. 配置浏览器代理
+
+  - 地址: 127.0.0.1
+  - 端口: 10086
+
+  5. 安装HTTPS证书（可选）
+
+  访问: http://127.0.0.1:8002/fetchCrtFile
+
+  6. 访问目标网站
+
+  框架会自动注入Hook，在浏览器控制台输出加密信息！
 ---
 
 ## 🎯 使用场景
