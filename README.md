@@ -47,18 +47,9 @@ crypto-analyzer-v5/
 ```
 
 ---
-
-## 🚀 安装
-
-```bash
-cd crypto-analyzer-v5
-npm install
-```
  🚀 使用步骤
 
   1. 安装依赖
-
-  cd D:\AI\crypto-analyzer-v5
   npm install
 
   2. 启动日志服务器
